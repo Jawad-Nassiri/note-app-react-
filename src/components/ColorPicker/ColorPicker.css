@@ -1,0 +1,28 @@
+.color-picker {
+  max-width: 600px;
+  margin: 0 auto 30px;
+  padding: 0 20px;
+  display: flex;
+  gap: 8px;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+}
+
+.color-circle {
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  border: 3px solid transparent;
+}
+
+.color-circle:hover {
+  transform: scale(1.1);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.color-circle.selected {
+  border-color: #333;
+  transform: scale(1.15);
+}
